@@ -1,0 +1,6 @@
+source "/home/amit/esp/v5.2.3/esp-idf/components/bootloader/Kconfig.projbuild"
+source "/home/amit/esp/v5.2.3/esp-idf/components/esp_app_format/Kconfig.projbuild"
+source "/home/amit/esp/v5.2.3/esp-idf/components/esp_rom/Kconfig.projbuild"
+source "/home/amit/esp/v5.2.3/esp-idf/components/esptool_py/Kconfig.projbuild"
+source "/home/amit/esp/v5.2.3/esp-idf/components/partition_table/Kconfig.projbuild"
+source "/home/amit/ESP_IDF_projects/ESP_iot/EPS_iot_sta_http/main/Kconfig.projbuild"
